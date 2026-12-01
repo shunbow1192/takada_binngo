@@ -1,0 +1,53 @@
+/* 番号確認 ⇄ 景品紹介 の丸い固定ボタン。両ページで共用 */
+.tk-prize-fab[hidden], .tk-prize-control[hidden] { display: none !important; }
+.tk-prize-fab {
+  position: fixed !important;
+  left: max(15px, env(safe-area-inset-left, 0px) + 15px);
+  bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index: 9999;
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: linear-gradient(140deg, #ff6f9f, #ef4e82);
+  border: 4px solid #fff;
+  box-shadow: 0 5px 0 #d94073, 0 10px 24px rgba(148, 66, 112, .28);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  text-decoration: none !important;
+  color: #fff !important;
+  text-align: center;
+  font-family: 'M PLUS Rounded 1c', sans-serif;
+  font-weight: 900;
+  line-height: 1.15;
+  transform: translateZ(0);
+  -webkit-tap-highlight-color: transparent;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.tk-prize-fab:hover { transform: translateY(-3px); box-shadow: 0 8px 0 #d94073, 0 13px 30px rgba(148,66,112,.32); }
+.tk-prize-fab:active { transform: translateY(2px); box-shadow: 0 2px 0 #d94073, 0 5px 15px rgba(148,66,112,.24); }
+.tk-prize-fab:focus-visible { outline: 4px solid #8b5cf6; outline-offset: 4px; }
+.tk-prize-fab-emoji { display: block; font-size: 25px; line-height: 1.12; }
+.tk-prize-fab-label { display: block; font-size: 12px; letter-spacing: .04em; }
+.tk-prize-fab.is-return { background: linear-gradient(140deg, #9e7df3, #8361de); box-shadow: 0 5px 0 #6745bf, 0 10px 24px rgba(105,76,163,.25); }
+.tk-prize-fab.is-return:hover { box-shadow: 0 8px 0 #6745bf, 0 13px 30px rgba(105,76,163,.28); }
+.tk-prize-control { background: #fff; border: 1px solid #f2edf3; border-radius: 22px; padding: 22px; margin-top: 20px; box-shadow: 0 12px 35px rgba(81,57,102,.09); font-family: 'M PLUS Rounded 1c', sans-serif; }
+.tk-prize-control h2 { margin: 0 0 9px; font-size: 20px; font-weight: 900; color: #40364b; }
+.tk-prize-control p { font-size: 13px; line-height: 1.8; margin: 0 0 13px; color: #736879; }
+.tk-prize-control-status { display: inline-flex; align-items: center; padding: 7px 13px; border-radius: 50px; background: #f3eff9; color: #8166a0; font-size: 12px; font-weight: 900; }
+.tk-prize-control-status.is-on { background: #e9fbf4; color: #197d63; }
+.tk-prize-control-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 14px; }
+.tk-prize-control button { cursor: pointer; border: 0; border-radius: 13px; padding: 12px 19px; background: #f6648e; color: white; font: 900 14px 'M PLUS Rounded 1c', sans-serif; box-shadow: 0 3px 0 #d34e77; }
+.tk-prize-control button:hover:not(:disabled) { filter: brightness(1.04); }
+.tk-prize-control button:disabled { opacity: .48; cursor: not-allowed; box-shadow: none; }
+.tk-prize-control button.is-stop { background: #83729b; box-shadow: 0 3px 0 #645476; }
+.tk-prize-control-message { margin-top: 12px !important; min-height: 1em; }
+@media (max-width: 640px) {
+  .tk-prize-fab { width: 68px; height: 68px; left: max(12px, env(safe-area-inset-left, 0px) + 12px); bottom: calc(14px + env(safe-area-inset-bottom,0px)); border-width: 3px; }
+  .tk-prize-fab-emoji { font-size: 23px; }
+  .tk-prize-fab-label { font-size: 11px; }
+  .tk-prize-control { padding: 17px 15px; }
+}
+@media (prefers-reduced-motion: reduce) { .tk-prize-fab { transition: none; } }

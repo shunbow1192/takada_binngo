@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff8ee">
+  <meta name="description" content="高田同窓会ビンゴ大会の景品紹介ページです。">
+  <title>景品一覧 | 高田同窓会ビンゴ大会</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=M+PLUS+Rounded+1c:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./prizes.css">
+  <link rel="stylesheet" href="./prize-nav.css">
+  <script src="./prizes.js" defer></script>
+  <script src="./prize-nav.js" defer></script>
+</head>
+<body data-page="prizes">
+  <div class="confetti confetti-a" aria-hidden="true"></div>
+  <div class="confetti confetti-b" aria-hidden="true"></div>
+  <div class="confetti confetti-c" aria-hidden="true"></div>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand" aria-label="高田同窓会ビンゴ大会">
+        <span class="brand-icon" aria-hidden="true">★</span>
+        <span>TAKADA <b>BINGO!</b></span>
+      </div>
+      <span class="topbar-tag">PRIZE LIST ✨</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="pageTitle">
+        <span class="hero-deco hero-star" aria-hidden="true">✦</span>
+        <span class="hero-deco hero-sparkle" aria-hidden="true">✳</span>
+        <span class="hero-deco hero-heart" aria-hidden="true">♥</span>
+        <p class="eyebrow">TAKADA ALUMNI BINGO</p>
+        <h1 id="pageTitle">わくわく<br><span>景品コレクション</span><span class="title-bang">!</span></h1>
+        <p class="hero-subtitle">今年のビンゴは、うれしい景品がいっぱい！🎉</p>
+        <div class="hero-chips"><span>🎁 豪華景品</span><span>✨ お楽しみ</span><span>🎊 高田同窓会</span></div>
+      </section>
+
+      <section class="prize-section" aria-labelledby="prizeTitle">
+        <div class="section-head">
+          <h2 id="prizeTitle">景品ラインナップ <span aria-hidden="true">🎁</span></h2>
+          <span class="section-pill">4 ITEMS</span>
+        </div>
+        <div id="prizeGrid" class="prize-grid" aria-live="polite">
+          <p class="loading-message">景品を表示しています…</p>
+        </div>
+        <p class="prize-note">※ 景品の詳細・受け取り方法は当日の会場案内をご確認ください。</p>
+      </section>
+    </main>
+    <footer>
+      <div class="footer-stars">✦ <span>★</span> ✦</div>
+      <p>高田同窓会ビンゴ大会</p>
+    </footer>
+  </div>
+</body>
+</html>
