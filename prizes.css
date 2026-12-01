@@ -101,3 +101,50 @@ footer { text-align: center; margin: 52px 0 10px; font-weight: 800; color: #8479
   .prize-content h3 { font-size: 25px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .prize-card { transition: none; } }
+
+/* ===== 景品カード：写真＋商品名 ===== */
+
+.prize-photo-box {
+  width: 100%;
+  height: 250px;
+  background: #fff4f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.prize-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 12px;
+}
+
+.prize-placeholder {
+  font-size: 90px;
+  font-weight: 900;
+  color: #f65e89;
+}
+
+.prize-content {
+  padding: 20px 14px 24px;
+  text-align: center;
+}
+
+.prize-content h3 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+/* スマホ用 */
+@media (max-width: 700px) {
+  .prize-photo-box {
+    height: 220px;
+  }
+
+  .prize-content h3 {
+    font-size: 22px;
+  }
+}
