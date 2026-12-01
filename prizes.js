@@ -5,15 +5,15 @@
   const PRIZES = [
     {
       name: '松阪牛',
-      image: '松阪牛ギフト 豪華絢爛ポスター.jpg'
+      image: 'poster-matusakausi.jpg'
     },
     {
       name: 'JTB旅行チケット 25,000円分',
-      image: 'JTB旅行券25,000円分の旅広告.jpg'
+      image: 'poster-JTB.jpg'
     },
     {
       name: 'AirPods 5',
-      image: 'ミニマルなAirPods5製品ポスター.jpg'
+      image: 'poster-AirPods5.jpg'
     },
     {
       name: '？？？',
