@@ -72,7 +72,13 @@
         </div>
         <p id="tkPrizeControlMessage" class="tk-prize-control-message" role="status" aria-live="polite"></p>
       `;
-      adminArea.appendChild(panel);
+      // 景品ボタンの設定を「抽選番号を登録」の直前に表示する。
+      const numberRegistrationPanel = adminArea.querySelector('section[aria-labelledby="numberInputTitle"]');
+      if (numberRegistrationPanel) {
+        adminArea.insertBefore(panel, numberRegistrationPanel);
+      } else {
+        adminArea.appendChild(panel);
+      }
       status = panel.querySelector('#tkPrizeControlStatus');
       toggle = panel.querySelector('#tkPrizeControlToggle');
       message = panel.querySelector('#tkPrizeControlMessage');
