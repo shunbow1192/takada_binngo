@@ -94,8 +94,8 @@
             <span id="finaleAdminBadge" class="finale-admin-badge">非公開</span>
           </div>
         
-          <p class="admin-subtitle">ビンゴカードの裏面に書かれた番号で、最後の1人を決めます。A〜Eの玉と1〜75の数字玉を引き、組み合わせを登録してください。</p>
-          <p class="finale-admin-prize">🏆 景品：<strong>参加費全額返金</strong></p>
+          <p class="admin-subtitle">スタバカードは中央FREEマスを除き穴が0〜3個の方が対象（最大10名様）。参加費返金はA〜Eと1〜75の玉を引いて、カード裏面と一致するコードの方を選びます。</p>
+          <p class="finale-admin-prize">☕ スタバカード700円分（最大10名様） ／ 🏆 <strong>参加費全額返金</strong></p>
         
           <div class="finale-reveal-actions">
             <strong id="finaleRevealText" class="finale-reveal-text">現在：参加者には非表示</strong>
@@ -172,29 +172,37 @@
         </div>
         <p class="history-note">※ 新しく出た番号から順に表示しています。</p>
       </section>
-      <!-- 既存の <section id="finaleSection" ...> から対応する </section> までを、この内容に置き換える -->
+      <!-- 最後の特別企画：２つの景品カード -->
       <section id="finaleSection" class="finale-section history-section" aria-labelledby="finaleTitle" hidden>
         <div class="section-head">
-          <div>
-            <h2 id="finaleTitle">🎁 最後の特別抽選</h2>
-          </div>
-          <span id="finaleCount" class="history-count">カードの裏面をチェック！</span>
+          <h2 id="finaleTitle">🎁 最後の特別企画</h2>
+          <span id="finaleCount" class="history-count" aria-hidden="true">抽選 0回</span>
         </div>
-      
-        <div class="finale-view-card">
-          <p id="finalePrize" class="finale-prize">参加費全額返金</p>
-      
-          <div class="finale-draw-panel">
-            <div class="finale-combination" aria-live="polite" aria-atomic="true">
-              <span id="finaleLatestLetter" class="finale-combo-letter">？</span>
-              <span class="finale-combo-hyphen">－</span>
-              <span id="finaleLatestNumber" class="finale-combo-number">？</span>
+        <div class="tk-prize-grid">
+          <article class="tk-prize-card tk-prize-coffee" aria-labelledby="tkCoffeeTitle">
+            <span class="tk-prize-emoji" aria-hidden="true">☕</span>
+            <h3 id="tkCoffeeTitle" class="tk-prize-title">スタバカード <span>700円分</span></h3>
+            <p class="tk-prize-desc">ビンゴカードの中央のFREEマスを除いて、<strong>開いている穴が0〜3個の方</strong>が対象！</p>
+            <p class="tk-prize-limit">🎁 景品のお渡しは最大10名様まで</p>
+            <p class="tk-prize-stage">📣 対象の方はビンゴカードを持って<br><strong>壇上へお越しください！</strong></p>
+          </article>
+          <article class="tk-prize-card tk-prize-refund" aria-labelledby="finalePrize">
+            <span class="tk-prize-emoji" aria-hidden="true">🏆</span>
+            <h3 id="finalePrize" class="finale-prize tk-prize-title">参加費全額返金</h3>
+            <p class="tk-prize-desc">ビンゴカードの<strong>裏面に書かれたアルファベットと数字</strong>が、抽選結果と一致した方が当選！</p>
+            <div class="finale-draw-panel tk-prize-draw">
+              <p class="tk-prize-caption">抽選されたラッキーコード</p>
+              <div class="finale-combination" aria-live="polite" aria-atomic="true">
+                <span id="finaleLatestLetter" class="finale-combo-letter">？</span>
+                <span class="finale-combo-hyphen">－</span>
+                <span id="finaleLatestNumber" class="finale-combo-number">？</span>
+              </div>
             </div>
-          </div>
-      
-          <div id="finaleWinCodeBox" class="finale-winning-code" hidden>
-            🏆 当選コードは <strong id="finaleWinningCode"></strong>！
-          </div>
+            <div id="finaleWinCodeBox" class="finale-winning-code" hidden>
+              🎉 当選コードは <strong id="finaleWinningCode"></strong>！
+            </div>
+            <p class="tk-prize-stage">📣 一致した方はビンゴカードを持って<br><strong>壇上へお越しください！</strong></p>
+          </article>
         </div>
       </section>
     </main>
