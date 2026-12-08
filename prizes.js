@@ -9,7 +9,7 @@
       fallbackImage: 'poster-matusakausi.jpg'
     },
     {
-      name: 'JTB旅行チケット 25,000円分',
+      name: 'JTB旅行チケット 30,000円分',
       image: 'poster-JTB.jpg'
     },
     {
