@@ -33,7 +33,7 @@
 .tk-prize-fab-label { display: block; font-size: 12px; letter-spacing: .04em; }
 .tk-prize-fab.is-return { background: linear-gradient(140deg, #9e7df3, #8361de); box-shadow: 0 5px 0 #6745bf, 0 10px 24px rgba(105,76,163,.25); }
 .tk-prize-fab.is-return:hover { box-shadow: 0 8px 0 #6745bf, 0 13px 30px rgba(105,76,163,.28); }
-.tk-prize-control { background: #fff; border: 1px solid #f2edf3; border-radius: 22px; padding: 22px; margin-top: 20px; box-shadow: 0 12px 35px rgba(81,57,102,.09); font-family: 'M PLUS Rounded 1c', sans-serif; }
+.tk-prize-control { background: #fff; border: 1px solid #f2edf3; border-radius: 22px; padding: 22px; margin: 0 0 22px; box-shadow: 0 12px 35px rgba(81,57,102,.09); font-family: 'M PLUS Rounded 1c', sans-serif; }
 .tk-prize-control h2 { margin: 0 0 9px; font-size: 20px; font-weight: 900; color: #40364b; }
 .tk-prize-control p { font-size: 13px; line-height: 1.8; margin: 0 0 13px; color: #736879; }
 .tk-prize-control-status { display: inline-flex; align-items: center; padding: 7px 13px; border-radius: 50px; background: #f3eff9; color: #8166a0; font-size: 12px; font-weight: 900; }
