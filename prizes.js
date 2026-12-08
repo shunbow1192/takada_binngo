@@ -17,6 +17,10 @@
       image: 'poster-AirPods5.jpg'
     },
     {
+      name: 'ハーゲンダッツ ギフトセット',
+      image: 'poster-haagendazs.jpg'
+    },
+    {
       name: '？？？',
       image: ''
     }
