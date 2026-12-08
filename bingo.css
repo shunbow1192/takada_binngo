@@ -1485,7 +1485,7 @@ footer small {
 }
 
 /* ===== スタバカード＆参加費返金：特別企画カード ===== */
-.tk-prize-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+.tk-prize-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; align-items:start; }
 .tk-prize-card {
   display:flex; flex-direction:column; min-width:0;
   padding:clamp(20px,3vw,29px); border:1px solid #eee7ed;
@@ -1511,12 +1511,12 @@ footer small {
 .tk-prize-desc { font-size:clamp(14px,1.7vw,16px); line-height:1.9; color:#655e70; margin:0 0 18px; }
 .tk-prize-desc strong { color:#393245; }
 .tk-prize-limit {
-  align-self:flex-start; padding:10px 13px; margin:0 0 17px;
+  align-self:flex-start; padding:10px 13px; margin:0 0 12px;
   border-radius:13px; background:#fff0d6;
   color:#835b2e; font-size:13px; font-weight:900;
 }
 .tk-prize-stage {
-  margin:auto 0 0; padding:15px 12px; border-radius:16px;
+  margin:0; padding:15px 12px; border-radius:16px;
   background:#f7f1fd; color:#66547b; text-align:center;
   line-height:1.85; font-size:clamp(13px,1.6vw,15px); font-weight:800;
 }
