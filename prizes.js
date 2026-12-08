@@ -5,7 +5,8 @@
   const PRIZES = [
     {
       name: '松阪牛',
-      image: 'poster-matusakausi.jpg'
+      image: 'poster-niku.jpg',
+      fallbackImage: 'poster-matusakausi.jpg'
     },
     {
       name: 'JTB旅行チケット 25,000円分',
@@ -47,7 +48,15 @@
       img.alt = prize.name;
       img.className = 'prize-photo';
       img.loading = 'lazy';
-      img.onerror = showPlaceholder;
+      img.onerror = () => {
+        // 新しい写真がまだGitHub Pagesに公開されていない間は旧画像を使う。
+        if (prize.fallbackImage && !img.dataset.fallback) {
+          img.dataset.fallback = 'true';
+          img.src = './' + prize.fallbackImage;
+        } else {
+          showPlaceholder();
+        }
+      };
       photoBox.appendChild(img);
     } else {
       showPlaceholder();
