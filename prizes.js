@@ -5,8 +5,7 @@
   const PRIZES = [
     {
       name: '松阪牛',
-      image: 'poster-niku.jpg',
-      fallbackImage: 'poster-matusakausi.jpg'
+      image: 'poster-matusakausi.jpg',
     },
     {
       name: 'JTB旅行チケット 30,000円分',
