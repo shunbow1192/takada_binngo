@@ -20,8 +20,9 @@
       image: 'poster-haagendazs.jpg'
     },
     {
-      name: '？？？',
-      image: ''
+      name: 'フラワーアレンジメント',
+      image: 'poster-hana.jpg',
+      sponsor: '景品提供：橿原神宮会館'
     }
   ];
 
@@ -72,6 +73,12 @@
     title.textContent = prize.name;
 
     content.appendChild(title);
+    if (prize.sponsor) {
+      const sponsor = document.createElement('p');
+      sponsor.className = 'prize-sponsor';
+      sponsor.textContent = prize.sponsor;
+      content.appendChild(sponsor);
+    }
     card.append(photoBox, content);
     grid.appendChild(card);
   });
